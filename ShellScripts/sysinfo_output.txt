@@ -1,0 +1,21 @@
+========================================
+System Information Report
+Name: Prince Tiwari
+Roll Number: 2601730380
+Date: Sat Nov 28 13:15:19 UTC 2026
+========================================
+
+CPU Information:
+Number of CPU Cores:                                  4
+
+Memory Information:
+Total Memory: 3.8Gi
+Used Memory: 472Mi
+
+Top 3 Processes by CPU Usage:
+    PID COMMAND         %CPU
+      1 systemd          0.1
+    157 networkd-dispat  0.0
+    233 unattended-upgr  0.0
+
+Report generated successfully.
